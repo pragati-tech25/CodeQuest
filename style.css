@@ -1,0 +1,74 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif,'poppins';
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(135deg, #4e91a3, #0072ff);
+}
+.app{
+    background: #fff;
+    width: 90%;
+    max-width: 600px;
+    margin: 100px auto 0;
+    border-radius: 15px;
+    padding: 39px;
+    box-shadow:  darkgray 15px 10px 19px;
+}
+.app h1{
+    font-weight: 600;
+    color: #001e4d;
+    font-size: 40px;
+    border-bottom: solid 1px #333;
+    padding: 30px;
+}
+.quiz{
+    padding: 20px 0 ;
+}
+.quiz h2{
+    font-size: 30px;
+    color: #002e7d;
+    font-weight: 600;
+    padding-bottom: 30px;
+}
+.btn{
+    
+    background:#f0f8ff;
+    color: #222;
+    font-size: 20px;
+    width: 100%;
+    border: 1px solid #25065f;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: left;
+    border-radius: 4px;
+    cursor: pointer;
+    transform: translateX(5px);
+    transition:0.3s;
+}
+.btn:hover{
+    background: #222;
+    color: black;
+}
+btn:disabled{
+    cursor: no-drop;
+}
+#next-btn{
+    background: #001e4d;
+    color: #fff;
+    font-weight: 500;
+    width: 150px;
+    border: 0px;
+    padding: 10px;
+    margin: 20px auto 0;
+    border-radius: 4px;
+    cursor: pointer;
+    display: none;
+}
+.correct{
+    background: green;
+}
+.Incorrect{
+    background:red;
+}
